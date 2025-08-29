@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sehat Link - Book a Doctor</title>
+    <link rel="stylesheet" href="/css/styles.css">
+    <link rel="stylesheet" href="/css/responsive.css">
+</head>
+<body>
+    
+<!-- Navbar Start -->
+<header>
+  <nav class="navbar">
+    <div class="logo">
+      <a href="index.html">
+        <img src="assets/img/Sehat Link.png" alt="Logo" width="50" height="50">
+        <p>SehatLink</p>
+    </a>
+    </div>
+
+    <!-- Hamburger Icon -->
+    <div class="hamburger" onclick="toggleMenu()">
+      ☰
+    </div>
+
+    <!-- Navigation Links -->
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="#service-cards">Services</a></li>
+      <li><a href="patient-form.html">Book a Doctor</a></li>
+      <li><a href="doctor-register.html">Doctor Register</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<!-- Patient Form Section -->
+
+<div class="form-container">
+    <h2>Book a Doctor Appointment</h2>
+    <form>
+      <div class="form-group">
+        <label for="name">Full Name</label>
+        <input type="text" id="name" placeholder="Enter your full name" required>
+      </div>
+
+      <div class="form-group">
+        <label for="email">Email Address</label>
+        <input type="email" id="email" placeholder="Enter your email" required>
+      </div>
+
+      <div class="form-group">
+        <label for="phone">Phone Number</label>
+        <input type="tel" id="phone" placeholder="+92 300 1234567" required>
+      </div>
+
+      <div class="form-group">
+        <label for="doctor">Select Doctor</label>
+        <select id="doctor" required>
+          <option value="">-- Choose Doctor --</option>
+          <option value="general">Dr. Ali - General Physician</option>
+          <option value="cardio">Dr. Ayesha - Cardiologist</option>
+          <option value="derma">Dr. Sara - Dermatologist</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label for="date">Appointment Date</label>
+        <input type="date" id="date" required>
+      </div>
+
+      <div class="form-group">
+        <label for="time">Appointment Time</label>
+        <input type="time" id="time" required>
+      </div>
+
+      <div class="form-group">
+        <label for="message">Describe Your Problem</label>
+        <textarea id="message" placeholder="Write your health issue..."></textarea>
+      </div>
+
+      <button type="submit" class="submit-btn">Book Appointment</button>
+    </form>
+  </div>
+
+
+
+    
+
+
+
+
+
+<!-- JS -->
+ <script>
+  function toggleMenu() {
+    document.getElementById("navLinks").classList.toggle("active");
+  }
+</script>
+</body>
+</html>

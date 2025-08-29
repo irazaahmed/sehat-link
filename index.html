@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sehat Link</title>
+    <link rel="stylesheet" href="/css/styles.css">
+    <link rel="stylesheet" href="/css/responsive.css">
+</head>
+<body>
+    
+<!-- Navbar Start -->
+<header>
+  <nav class="navbar">
+    <div class="logo">
+      <a href="index.html">
+        <img src="assets/img/Sehat Link.png" alt="Logo" width="50" height="50">
+        <p>SehatLink</p>
+    </a>
+    </div>
+
+    <!-- Hamburger Icon -->
+    <div class="hamburger" onclick="toggleMenu()">
+      ☰
+    </div>
+
+    <!-- Navigation Links -->
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="#service-cards">Services</a></li>
+      <li><a href="patient-form.html">Book a Doctor</a></li>
+      <li><a href="doctor-register.html">Doctor Register</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+
+<!-- Hero Section -->
+<section class="hero">
+  <div class="hero-content">
+    <h1>Welcome to <span>SehatLink</span></h1>
+    <p>Connecting you to trusted doctors, nurses, and healthcare professionals at your doorstep.</p>
+    <div class="hero-buttons">
+      <a href="patient-form.html" class="btn">Book a Doctor</a>
+      <a href="doctor-register.html" class="btn btn-outline">Register as Doctor</a>
+    </div>
+  </div>
+</section>
+
+<!-- Services Section -->
+<section class="services" id="service-cards">
+  <h2>Our Services</h2>
+  <div class="service-cards">
+    <div class="card">
+      <h3>💉 Injection & IV</h3>
+      <p>Get safe injections, IV drips, and blood samples at your home.</p>
+    </div>
+    <div class="card">
+      <h3>🧘 Physiotherapy</h3>
+      <p>Professional therapists for rehabilitation and pain relief.</p>
+    </div>
+    <div class="card">
+      <h3>👩‍⚕️ Female Doctors</h3>
+      <p>Consult experienced female doctors for your health needs.</p>
+    </div>
+    <div class="card">
+      <h3>👶 Child Specialist</h3>
+      <p>Expert pediatricians to care for your little ones at home.</p>
+    </div>
+    <div class="card">
+      <h3>🧓 Elderly Care</h3>
+      <p>Dedicated nursing and elderly care services at your doorstep.</p>
+    </div>
+    <div class="card">
+      <h3>🩹 Wound Dressing</h3>
+      <p>Post-surgery wound care and dressing by certified nurses.</p>
+    </div>
+    <div class="card">
+      <h3>🫀 BP Monitoring</h3>
+      <p>Regular blood pressure, sugar, and cardiac monitoring at home.</p>
+    </div>
+    <div class="card">
+      <h3>🧠 Mental Health Support</h3>
+      <p>Get connected with certified therapists for stress & counseling.</p>
+    </div>
+  </div>
+</section>
+
+
+
+    
+
+
+
+
+
+<!-- JS -->
+ <script>
+  function toggleMenu() {
+    document.getElementById("navLinks").classList.toggle("active");
+  }
+</script>
+</body>
+</html>

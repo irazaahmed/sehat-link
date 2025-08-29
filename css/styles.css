@@ -1,0 +1,249 @@
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    font-family: Arial, sans-serif;
+  }
+
+    header {
+    background: #0d6efd; /* Healthcare Blue */
+    padding: 15px 40px;
+    position: fixed;   /* 👈 Sticky */
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;     /* Always on top */
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1); /* nice shadow */
+  }
+
+  .navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    /* border: 1px solid red; */
+
+  }
+
+  .logo a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    /* border: 1px solid blue; */
+  }
+
+  .logo p {
+    color: white;
+    font-size: 24px;
+    font-weight: bold;
+    margin: 0;
+  }
+
+  .logo a {
+    color: white;
+    font-size: 24px;
+    font-weight: bold;
+    text-decoration: none;
+  }
+
+  .nav-links {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+  }
+
+  .nav-links li a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+    padding: 8px 12px;
+    transition: background 0.3s;
+    border-radius: 6px;
+  }
+
+  .nav-links li a:hover {
+    background: #ffffff33; /* hover effect */
+  }
+
+    /* Hamburger (hidden by default) */
+  .hamburger {
+    display: none;
+    font-size: 26px;
+    color: white;
+    cursor: pointer;
+  }
+
+
+
+  /* Hero Section */
+  
+  .hero {
+    height: 90vh;
+    background: linear-gradient(rgba(13, 110, 253, 0.8), rgba(13, 110, 253, 0.8)), 
+                url('https://images.unsplash.com/photo-1588776814546-ec7d3b5a52f2') no-repeat center/cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+    padding: 20px;
+  }
+
+  .hero-content h1 {
+    font-size: 48px;
+    margin-bottom: 20px;
+  }
+
+  .hero-content h1 span {
+    color: #ffc107; /* yellow highlight */
+  }
+
+  .hero-content p {
+    font-size: 20px;
+    margin-bottom: 30px;
+  }
+
+  .hero-buttons .btn {
+    text-decoration: none;
+    background: #ffc107;
+    color: #000;
+    padding: 12px 24px;
+    margin: 0 10px;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: 0.3s;
+  }
+
+  .hero-buttons .btn:hover {
+    background: #ffca2c;
+  }
+
+  .btn-outline {
+    background: transparent;
+    border: 2px solid #ffc107;
+    color: #fff;
+  }
+
+  .btn-outline:hover {
+    background: #ffc107;
+    color: #000;
+  }
+
+  /* Services Section */
+  .services {
+    padding: 60px 20px;
+    background: #f8f9fa;
+    text-align: center;
+  }
+
+  .services h2 {
+    font-size: 36px;
+    margin-bottom: 40px;
+    color: #0d6efd;
+  }
+
+  .service-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    max-width: 1100px;
+    margin: auto;
+  }
+
+  .card {
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    transition: transform 0.3s;
+  }
+
+  .card:hover {
+    transform: translateY(-8px);
+  }
+
+  .card h3 {
+    font-size: 20px;
+    margin-bottom: 10px;
+    color: #0d6efd;
+  }
+
+  .card p {
+    font-size: 14px;
+    color: #555;
+  }
+
+
+
+  /* Patient Form */
+
+  .form-container {
+      max-width: 600px;
+      margin: 100px auto;
+      background: #fff;
+      padding: 30px;
+      border-radius: 10px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    }
+
+    .form-container h2 {
+      text-align: center;
+      margin-bottom: 20px;
+      color: #0d6efd;
+    }
+
+    .form-group {
+      margin-bottom: 15px;
+    }
+
+    .form-group label {
+      display: block;
+      font-weight: bold;
+      margin-bottom: 6px;
+      color: #333;
+    }
+
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+      width: 100%;
+      padding: 12px;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      font-size: 16px;
+      outline: none;
+      transition: 0.3s;
+    }
+
+    .form-group input:focus,
+    .form-group select:focus,
+    .form-group textarea:focus {
+      border-color: #0d6efd;
+      box-shadow: 0 0 6px rgba(13, 110, 253, 0.2);
+    }
+
+    .form-group textarea {
+      resize: none;
+      height: 100px;
+    }
+
+    .submit-btn {
+      width: 100%;
+      background: #0d6efd;
+      color: #fff;
+      border: none;
+      padding: 14px;
+      border-radius: 8px;
+      font-size: 18px;
+      font-weight: bold;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .submit-btn:hover {
+      background: #084298;
+    }

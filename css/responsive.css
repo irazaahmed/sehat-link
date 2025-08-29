@@ -1,0 +1,70 @@
+  @media (max-width: 768px) {
+    .nav-links {
+      flex-direction: column;
+      background: #0d6efd;
+      position: absolute;
+      top: 65px;
+      right: 0;
+      width: 200px;
+      display: none;
+      padding: 20px;
+      border-radius: 0 0 0 10px;
+    }
+
+    .nav-links li {
+      margin: 10px 0;
+    }
+
+    .hamburger {
+      display: block;
+    }
+    .hero-content h1 {
+    font-size: 28px;
+  }
+
+  .hero-content p {
+    font-size: 16px;
+  }
+
+  .hero-buttons {
+    display: flex;
+    flex-direction: column; /* vertical layout */
+    gap: 15px; /* space between buttons */
+    align-items: center;
+  }
+
+  .hero-buttons .btn {
+    margin: 0; /* remove horizontal margin */
+    width: 80%; /* buttons take more width on mobile */
+    max-width: 250px;
+  }
+      .form-container {
+        margin: 100px 20px;
+        padding: 20px;
+      }
+
+      .submit-btn {
+        font-size: 16px;
+        padding: 12px;
+      }
+
+}
+
+  @media (max-width: 480px) {
+    .hero h1 {
+      font-size: 1.6rem;
+    }
+    .hero p {
+      font-size: 1rem;
+    }
+    .hero button {
+      padding: 10px 20px;
+      font-size: 0.9rem;
+    }
+  }
+
+  .nav-links.active {
+    display: flex;
+  }
+
+  
